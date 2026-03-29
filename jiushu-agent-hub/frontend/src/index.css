@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 司内中台风格：浅色底、主色近似 Ant Design #1677ff */
+@layer base {
+  :root {
+    --background: 220 14% 96%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --primary: 215 91% 54%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 14% 42%;
+    /* 次要强操作 / 成功态（对齐常见「成功」绿） */
+    --accent: 133 52% 42%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 90%;
+    --radius: 0.375rem;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}

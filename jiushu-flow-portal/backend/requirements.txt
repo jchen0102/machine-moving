@@ -1,0 +1,7 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+openai==1.57.4
+pydantic==2.10.3
+# Python 3.9：为 Pydantic 等对 PEP604 注解的解析提供回退（消除偶发 `TypeError: unsupported operand type(s) for |`）
+eval-type-backport>=0.2.0

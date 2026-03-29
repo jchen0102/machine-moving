@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1000px 500px at 0% -20%, rgba(56, 189, 248, 0.12), transparent),
+    radial-gradient(800px 400px at 100% 0%, rgba(168, 85, 247, 0.1), transparent), #070b14;
+}
+
+.ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-table {
+  background: transparent !important;
+}
+.ant-table-thead > tr > th {
+  background: rgba(17, 24, 39, 0.85) !important;
+  border-bottom: 1px solid rgba(55, 65, 81, 0.6) !important;
+  color: #9ca3af !important;
+}
+.ant-table-tbody > tr > td {
+  border-bottom: 1px solid rgba(55, 65, 81, 0.4) !important;
+}
+.ant-table-tbody > tr:hover > td {
+  background: rgba(30, 41, 59, 0.35) !important;
+}
